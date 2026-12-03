@@ -2,13 +2,7 @@
 
 A [Claude Code](https://claude.com/claude-code) plugin that shows the model, the context window and your plan limits right under the prompt:
 
-```
-  Model   Opus 5.5   Effort ●●○○○ medium
-
-  Context █████▒░░░░░░░░ 37% 150k/400k
-
-  Session ██████░░░░░░░░ 48% · resets 3:20 PM    Week    ██░░░░░░░░░░░░ 13% · resets Tue 1:00 AM
-```
+![The context-map strip under the Claude Code prompt](docs/strip.png)
 
 - **Model / Effort**: the model and effort level the last main-conversation request was sent with. It appears after the first request of a session.
 - **Context**: how full the window is. The bar has one coloured segment per category (system prompt, tools, MCP tools, memory, skills, messages); `▒` is the auto-compact buffer and `░` is free space. The colours are the ones `/context` uses.
