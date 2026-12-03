@@ -14,6 +14,8 @@ Figures refresh after every turn and after a compact. Token counts are local est
 
 `/context-map` opens a pane with more detail. Run it again, press `Esc` or press `q` to close it.
 
+![The /context-map pane, Overview tab](docs/pane.png)
+
 | Tab | Shows |
 |---|---|
 | `1` Overview | The context bar with a colour legend, plan usage, and how much of the used context memory, skills, MCP servers and agents take |
