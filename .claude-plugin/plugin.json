@@ -1,0 +1,19 @@
+{
+  "name": "context-map",
+  "version": "0.1.5",
+  "description": "Shows model, effort, context usage (memory, skills, MCP, agents) and plan limits under the prompt, with a /context-map pane for detail",
+  "author": {
+    "name": "Giampiero de Vita",
+    "url": "https://github.com/Giampiero90-dev"
+  },
+  "homepage": "https://github.com/Giampiero90-dev/claude-context-map",
+  "repository": "https://github.com/Giampiero90-dev/claude-context-map",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "context",
+    "statusline",
+    "plugin"
+  ],
+  "types": "./types/index.d.ts"
+}

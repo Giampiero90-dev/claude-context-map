@@ -1,0 +1,5 @@
+.DS_Store
+*.log
+# Types Claude Code writes beside a loaded plugin
+.claude-plugin/types/
+tsconfig.json

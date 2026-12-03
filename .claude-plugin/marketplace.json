@@ -1,0 +1,15 @@
+{
+  "name": "claude-context-map",
+  "description": "Context, model/effort and plan-usage strip for Claude Code",
+  "owner": {
+    "name": "Giampiero de Vita",
+    "url": "https://github.com/Giampiero90-dev"
+  },
+  "plugins": [
+    {
+      "name": "context-map",
+      "source": "./",
+      "description": "Model, effort, context usage and plan limits under the prompt, plus a /context-map pane"
+    }
+  ]
+}
