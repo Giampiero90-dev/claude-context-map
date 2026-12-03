@@ -1,6 +1,6 @@
 {
   "name": "context-map",
-  "version": "0.1.5",
+  "version": "0.1.6",
   "description": "Shows model, effort, context usage (memory, skills, MCP, agents) and plan limits under the prompt, with a /context-map pane for detail",
   "author": {
     "name": "Giampiero de Vita",

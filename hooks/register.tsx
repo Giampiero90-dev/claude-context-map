@@ -436,7 +436,15 @@ export const register: Register = on => {
         { name: `MCP servers · ${live}/${snap.mcp.length}`, tokens: sum(snap.mcp) },
         { name: `Agents · ${snap.agents.length}`, tokens: sum(snap.agents) },
       ]
-      const colors = ['remember', 'planMode', 'ide', 'claude']
+      // Same colours as the legend above, so a source and its segment match.
+      const colorOf = (id: string, fallback: string): string =>
+        snap.categories.find(c => c.id === id)?.color ?? fallback
+      const colors = [
+        colorOf('memory_files', 'remember'),
+        colorOf('skills', 'planMode'),
+        colorOf('mcp_tools', 'ide'),
+        colorOf('custom_agents', 'claude'),
+      ]
       body = (
         <Box flexDirection="column" gap={1}>
           {summary}
